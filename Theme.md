@@ -1,0 +1,3 @@
+My inspiration for this map is to create a "dead city" environment in which the player much collect three artifacts in order to escape. I'd like to create some kind of central hub area that has passageways to other corridors and rooms. Ideally I'll be able to master skyboxes in order to create sense of separation between "buildings" - like houses, shops, cursed grounds where cultists made sacrifices to their demonic deities... *ahem*
+
+In my head I'm imagining a building aesthetic slightly medieval, or maybe more renaissance-esque, but I'm not currently set on anything specific. However, whatever I do land on will include the idea of desertion or abandoned-ness due to the corruption of a cult grown out of control. 
