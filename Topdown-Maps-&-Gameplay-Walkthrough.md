@@ -20,3 +20,18 @@ E. Temple Doors - player must defeat enemy #3 before these doors are able to be 
 T1. After defeating enemy #3 the player collects a key and the doors to the temple are unlocked
 
 # Temple Hall / Hub Room
+
+![image](https://github.com/user-attachments/assets/ec7b0bf8-a2c9-47f4-9f8c-002f6f140c02)
+
+## Encounter Route
+No enemies in this room!
+
+## Points of Interest
+A. Key Dais - raised platform with three empty pedestals. When the player comes in contact with one of the pedestals the key they collected outside will be used.
+B. West Door - one of the routes the player will go down to collect a key.
+C. East Door - one of the routes the player will go down to collect a key.
+D. Key Platforms - Raised platforms that hold a key. Behind the keys the player can see a door. Visually, the player will see a platform with a key in front of it, and the door that leads to the raised platform below it.
+E. Big Boss Door - the big scary door that leads to the Big Boss room.
+
+## Triggers
+T1. When all three keys are inserted into the pedestals, the Big Boss room is unlocked and the player can charge forward.
