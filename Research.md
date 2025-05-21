@@ -1,4 +1,4 @@
-# City of Bones – Quake Single Player Map
+# Temple Of The Forgotten God – Quake Single Player Map
 ## Concept Design Research
 
 ***
@@ -29,7 +29,3 @@ https://youtu.be/D40T6gfm8oE?t=51170
 Each version of Castle Town is slightly different, but they all contain one constant – the center fountain. This isn’t necessarily something that I will put in my level, however I do like using something like this as a central landmark that they can use to orient themselves. In the Ocarina of Time versions, I really enjoy the preview of Hyrule Castle in the distance as you look through the buildings. I think I’d like to do something similar to indicate to the player where their goal is.
 
 ***
-
-### Moodboard
-
-COMING SOON
