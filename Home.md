@@ -1,1 +1,1 @@
-Welcome to the hustis_CityofBones wiki!
+Welcome to the hustis_TempleOfTheForgottonGod wiki!
